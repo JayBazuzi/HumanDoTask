@@ -2,3 +2,4 @@ approvaltests
 pytest
 ruff
 mypy
+types-setuptools

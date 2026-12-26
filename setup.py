@@ -7,7 +7,7 @@ HERE = Path(__file__).parent
 # _version_file_contents = (HERE / "project" / "version.py").read_text()
 # matched = re.search(r'"(.*)"', _version_file_contents)
 # VERSION = matched.group(1) if matched is not None else "UNKNOWN VERSION"
-VERSION = 1
+VERSION = "1"
 
 setup(
     name="approvaltests.startup",
