@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 import datetime
-import traceback
+import types
 import typing
 
 
@@ -67,7 +67,7 @@ class Process:
             self,
             exception_type: typing.Optional[type[BaseException]],
             exception: typing.Optional[BaseException],
-            exception_traceback: typing.Optional[traceback.TracebackException],
+            exception_traceback: typing.Optional[types.TracebackType],
         ) -> None:
             self.go._manual.stop()
             self.go._automated.start()
